@@ -60,12 +60,12 @@ a {
 
 .portrait {
   display: block;
-  width: 104px;
-  height: 104px;
+  width: 132px;
+  aspect-ratio: 7 / 9;
   margin-bottom: 28px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 50%;
+  border-radius: 8px;
   background: #ebe7df;
 }
 
@@ -73,7 +73,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center top;
 }
 
 .identity h1 {
@@ -249,9 +249,6 @@ a {
 }
 
 .publication {
-  display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
-  gap: 28px;
   padding: 28px 0;
   border-top: 1px solid var(--line-soft);
 }
@@ -259,76 +256,6 @@ a {
 .publication:first-of-type {
   border-top: 0;
   padding-top: 4px;
-}
-
-.thumb {
-  position: relative;
-  display: flex;
-  min-height: 112px;
-  align-items: flex-end;
-  justify-content: flex-start;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 12px;
-  background: #eee9df;
-}
-
-.thumb::before,
-.thumb::after {
-  position: absolute;
-  content: "";
-  border-radius: 999px;
-}
-
-.thumb::before {
-  width: 112px;
-  height: 112px;
-  right: -42px;
-  top: -34px;
-  background: rgba(255, 255, 255, 0.46);
-}
-
-.thumb::after {
-  width: 58px;
-  height: 58px;
-  left: 18px;
-  top: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-}
-
-.thumb span {
-  position: relative;
-  z-index: 1;
-  color: rgba(255, 255, 255, 0.92);
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-}
-
-.prompt-thumb {
-  background:
-    linear-gradient(135deg, rgba(16, 89, 82, 0.82), rgba(47, 111, 104, 0.36)),
-    linear-gradient(45deg, #172b28, #9fc7be);
-}
-
-.hallo-thumb {
-  background:
-    linear-gradient(135deg, rgba(91, 53, 36, 0.85), rgba(205, 141, 95, 0.42)),
-    linear-gradient(45deg, #2b1d18, #dfb088);
-}
-
-.dic-thumb {
-  background:
-    linear-gradient(135deg, rgba(53, 64, 90, 0.86), rgba(120, 144, 190, 0.4)),
-    linear-gradient(45deg, #1f2636, #9aa9cb);
-}
-
-.human-thumb {
-  background:
-    linear-gradient(135deg, rgba(55, 69, 46, 0.88), rgba(143, 167, 105, 0.4)),
-    linear-gradient(45deg, #242d1d, #b3c48f);
 }
 
 .pub-meta {
@@ -411,8 +338,7 @@ a {
   }
 
   .portrait {
-    width: 92px;
-    height: 92px;
+    width: 116px;
     margin-bottom: 22px;
   }
 
@@ -442,15 +368,6 @@ a {
 
   .lead {
     font-size: 24px;
-  }
-
-  .publication {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .thumb {
-    min-height: 96px;
   }
 
   .timeline-item {
