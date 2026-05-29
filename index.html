@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Yuxuan Chen, master's student at Fudan University, working on visual generation and multimodal learning."
+    >
+    <title>Yuxuan Chen — Personal Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="portrait" href="#about" aria-label="Back to top">
+          <img src="微信图片_20250525145751.jpg" alt="Portrait of Yuxuan Chen">
+        </a>
+
+        <div class="identity">
+          <h1>Yuxuan Chen</h1>
+          <p class="cn">Chen Yuxuan</p>
+          <p class="role">Master's student</p>
+          <p class="affiliation">School of Computer Science<br>Fudan University</p>
+        </div>
+
+        <nav class="jump" aria-label="Page sections">
+          <a href="#about"><span></span>About</a>
+          <a href="#publications"><span></span>Publications</a>
+          <a href="#education"><span></span>Education</a>
+          <a href="#contact"><span></span>Contact</a>
+        </nav>
+
+        <div class="sidebar-foot">
+          <a href="mailto:316969099@qq.com">316969099@qq.com</a>
+          <a href="https://github.com/fudan-generative-vision" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section id="about" class="section intro-section">
+          <div class="section-title">
+            <h2>About</h2>
+            <span></span>
+          </div>
+
+          <p class="lead">
+            I am a master's student at the School of Computer Science, Fudan University, working on visual generation
+            and multimodal learning.
+          </p>
+          <p>
+            Previously, I obtained my bachelor's degree in Internet of Things Engineering from the Faculty of
+            Computing, Harbin Institute of Technology. My research focuses on core problems in cutting-edge computer
+            vision, including diffusion-based generation, audio-driven portrait animation, temporally coherent video
+            restoration, and human-centric video generation.
+          </p>
+
+          <div class="interests" aria-label="Research interests">
+            <span>Visual Generation</span>
+            <span>Multimodal Learning</span>
+            <span>Portrait Animation</span>
+            <span>Video Restoration</span>
+            <span>Human-Centric Video</span>
+          </div>
+        </section>
+
+        <section id="publications" class="section">
+          <div class="section-title">
+            <h2>Selected Publications</h2>
+            <span></span>
+          </div>
+
+          <article class="publication">
+            <div class="thumb prompt-thumb">
+              <span>ICML</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">ICML 2026 · Visual Generation</div>
+              <h3>Prompt Reinjection: Alleviating Prompt Forgetting in Multimodal Diffusion Transformers</h3>
+              <p>
+                A training-free inference framework that mitigates semantic attenuation across deep layers in
+                multimodal diffusion transformers.
+              </p>
+              <div class="pub-links">
+                <a href="ICML_2026__Mitigating_Text_Feature_Degradation_in_MMDiT_via_Cross_layer_Residual_of_Condition_Features.pdf">PDF</a>
+                <a href="https://github.com/fudan-generative-vision/PromptReinjection/" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="thumb hallo-thumb">
+              <span>SA</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">SIGGRAPH Asia 2025 · Portrait Animation</div>
+              <h3>Hallo4: High-Fidelity Dynamic Portrait Animation via Direct Preference Optimization</h3>
+              <p>
+                An audio-driven portrait animation model using direct preference optimization for temporally coherent
+                and realistic dynamic video portraits.
+              </p>
+              <div class="pub-links">
+                <a href="hallo4.pdf">PDF</a>
+                <a href="https://github.com/fudan-generative-vision/hallo4" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="thumb dic-thumb">
+              <span>ICCV</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">ICCV 2025 · Video Restoration</div>
+              <h3>DicFace: Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration</h3>
+              <p>
+                A video face restoration method based on Dirichlet-constrained variational codebook mapping for
+                improved temporal smoothness and consistency.
+              </p>
+              <div class="pub-links">
+                <a href="dicfce.pdf">PDF</a>
+                <a href="https://github.com/fudan-generative-vision/DicFace.git" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="thumb human-thumb">
+              <span>CVPR</span>
+            </div>
+            <div class="pub-body">
+              <div class="pub-meta">CVPR 2025 · Dataset</div>
+              <h3>OpenHumanVid: A Large-Scale High-Quality Dataset for Enhancing Human-Centric Video Generation</h3>
+              <p>
+                A large-scale dataset designed to improve domain accuracy and structural tracking for high-fidelity
+                human-centric video synthesis.
+              </p>
+              <div class="pub-links">
+                <a href="openhumanvid.pdf">PDF</a>
+                <a href="https://github.com/fudan-generative-vision/OpenHumanVid/" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section id="education" class="section">
+          <div class="section-title">
+            <h2>Education</h2>
+            <span></span>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="time">Present</div>
+              <div>
+                <h3>Fudan University</h3>
+                <p>Master's student, School of Computer Science.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="time">B.Eng.</div>
+              <div>
+                <h3>Harbin Institute of Technology</h3>
+                <p>Internet of Things Engineering, Faculty of Computing.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+          <div class="section-title">
+            <h2>Contact</h2>
+            <span></span>
+          </div>
+          <p>
+            For research discussion or collaboration, please feel free to reach me by email.
+          </p>
+          <a class="email-link" href="mailto:316969099@qq.com">316969099@qq.com</a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
